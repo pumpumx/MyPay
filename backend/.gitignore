@@ -1,0 +1,9 @@
+
+/src/generated/prisma
+
+#env files not getting pushed 
+.env
+
+#node_modules
+node_modules
+
