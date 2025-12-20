@@ -25,6 +25,12 @@ model User {
   verified     String?
   refreshToken String? //optional for now 
   avatar       String? //optional ,  use cloudinary to get the string of the uploaded imagae
+  RefreshToken String?i 
+}
+
+enum Role {
+  User
+  Admin
 }
 
 /// ==============================================
@@ -33,8 +39,8 @@ model User {
 
 model Account {
   id         Int     @id @unique @default(autoincrement())
-  balance    Int
-  AccNumber  String?
+  Balance    Int
+  AccNumber  String? //Keeping few things optional as i am just building a finite state machine first 
   BranchName String?
   ISFC       String?
 }
