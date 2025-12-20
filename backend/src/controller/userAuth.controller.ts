@@ -8,4 +8,5 @@ export const userRegister = (req: Request, res: Response) => {
 
   //do next steps with these variables
   //Validate everything
+  if (!username) throw Error("Username not found")
 }
