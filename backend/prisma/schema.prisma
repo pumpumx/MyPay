@@ -25,7 +25,6 @@ model User {
   verified     String?
   refreshToken String? //optional for now 
   avatar       String? //optional ,  use cloudinary to get the string of the uploaded imagae
-  RefreshToken String?i 
 }
 
 enum Role {
@@ -38,9 +37,10 @@ enum Role {
 /// ==============================================
 
 model Account {
-  id         Int     @id @unique @default(autoincrement())
-  Balance    Int
-  AccNumber  String? //Keeping few things optional as i am just building a finite state machine first 
-  BranchName String?
-  ISFC       String?
+  id          Int     @id @unique @default(autoincrement())
+  Balance     Int
+  AccNumber   String? //Keeping few things optional as i am just building a finite state machine first 
+  BranchName  String?
+  ISFC        String?
+  creditScore Int
 }
